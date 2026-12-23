@@ -6,7 +6,7 @@ namespace AuroraStation
 {
 	internal class Cargo
 	{
-		public static int[] OprKolvoCargo(out int[] cargos)
+		public static int[] OprKolvoCargo()
 		{
 			Console.WriteLine("Сколько всего груза?");
 			int n = int.Parse(Console.ReadLine());
@@ -30,7 +30,7 @@ namespace AuroraStation
 			int s = 0;
 			foreach (int i in cargos)
 			{
-				s += i
+				s += i;
 
 
 			}
